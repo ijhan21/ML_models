@@ -41,6 +41,20 @@ AndroidDemo/
 
 ## 빌드 방법
 
+### VSCode에서 빌드 (Windows)
+
+VSCode에서도 실행 가능합니다! 자세한 내용은 [VSCODE_SETUP.md](VSCODE_SETUP.md) 참조
+
+**빠른 시작:**
+1. `Ctrl + Shift + B` - 빌드
+2. `Ctrl + Shift + P` → "Tasks: Run Task" → "Run App" 선택
+
+**터미널에서:**
+```bash
+.\gradlew.bat assembleDebug    # 빌드
+.\gradlew.bat installDebug     # 설치 (기기 연결 필요)
+```
+
 ### Android Studio에서 빌드
 
 1. Android Studio를 실행합니다
@@ -52,13 +66,12 @@ AndroidDemo/
 ### 명령줄에서 빌드
 
 ```bash
-# 디버그 APK 빌드
+# Windows
+.\gradlew.bat assembleDebug        # 디버그 APK 빌드
+.\gradlew.bat installDebug         # 앱 설치 (디바이스 연결 필요)
+
+# Linux/Mac
 ./gradlew assembleDebug
-
-# 릴리스 APK 빌드
-./gradlew assembleRelease
-
-# 앱 설치 및 실행 (디바이스 연결 필요)
 ./gradlew installDebug
 ```
 
